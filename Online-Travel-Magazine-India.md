@@ -1,0 +1,3 @@
+Welcome to the OnlineTravelMagazineIndia wiki!
+
+**[TheTravelBoss.com](http://www.thetravelboss.com)** is a Online Travel Magzine that many people should find useful to their travel agendas, but helpful in deciding where to go and who to stay with. If you take a look around the website then you will see that there are plenty of categories for travelers to look at if they are interested in finding out more information about where to go and which companies to do business with.
